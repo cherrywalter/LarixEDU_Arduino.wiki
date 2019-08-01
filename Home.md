@@ -1,5 +1,5 @@
 # Welcome
-Welcome to the LarixEDU_Arduino wiki! You'll find information about the board [LarixEDU V3a(https://github.com/cherrywalter/LarixEDU_Arduino/wiki/XMC4700-LarixEDUv3)).
+Welcome to the LarixEDU_Arduino wiki! You'll find information about the board [LarixEDU V3a](https://github.com/cherrywalter/LarixEDU_Arduino/wiki/XMC4700-LarixEDUv3)).
 Please have a look on the sidebar to find the related information.
 
 ## Current Status
