@@ -1,4 +1,3 @@
-* [Jonastest](https://github.com/cherrywalter/LarixEDU_Arduino/wiki/jonastest)
 * [Home](https://github.com/cherrywalter/LarixEDU_Arduino/wiki)  
 * [Issues](https://github.com/cherrywalter/LarixEDU_Arduino/wiki/Issues)
 * [Implementation in Arduino IDE](https://github.com/cherrywalter/LarixEDU_Arduino/wiki/Implementation-in-Arduino-IDE)  
