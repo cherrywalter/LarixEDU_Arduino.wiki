@@ -18,3 +18,4 @@
 *.woff binary
 *.pyc binary
 *.pdf binary
+*.PNG binary
