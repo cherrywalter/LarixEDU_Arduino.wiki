@@ -26,8 +26,8 @@ For this reason the needed periphery for a educational flightcontrollerboard is 
 | CAN interface| No | No | U4 |
 
 <p float="left">
-  <img src="https://raw.githubusercontent.com/wiki/cherrywalter/LarixEDU_Arduino/pictures/EDUV3.jpg" width="400" />
-  <img src="https://raw.githubusercontent.com/wiki/cherrywalter/LarixEDU_Arduino/pictures/EDUV3_BOT.JPG" width="400" /> 
+  <img src="https://raw.githubusercontent.com/wiki/cherrywalter/LarixEDU_Arduino/pictures/EDUV3.jpg" width="300" />
+  <img src="https://raw.githubusercontent.com/wiki/cherrywalter/LarixEDU_Arduino/pictures/EDUV3_BOT.JPG" width="300" /> 
 </p>
  
 *Larix EDU V3 topside rendering*
