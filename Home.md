@@ -1,6 +1,6 @@
 # Welcome
 Welcome to the LarixEDU_Arduino wiki! You'll find information about the currently supported board [LarixEDU V3a](https://github.com/cherrywalter/LarixEDU_Arduino/wiki/XMC4700-LarixEDUv3).
-Please have a look on the sidebar to find the related information. This git is a adaption of the [Infineon XMC-for-Arduino Git] (https://github.com/Infineon/XMC-for-Arduino) for our LarixEDU V3a Board.
+Please have a look on the sidebar to find the related information. This git is a adaption of the [Infineon XMC-for-Arduino Git](https://github.com/Infineon/XMC-for-Arduino) for our LarixEDU V3a Board.
 
 ## Current Status
 * Basic features comparable to Arduino implemented
