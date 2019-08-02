@@ -38,5 +38,4 @@ In the boards list **Tools** > **Board**, you will now find the XMC microcontrol
 ### Different Notes
 
 * **Note: This will only work for Arduino IDE >=1.5**
-* **Note: Note the differences of the boards included in this repository if compared to the Arduino boards**
 * **Note: Refer also to the LICENSE.md/txt file of the repositories for further information**
