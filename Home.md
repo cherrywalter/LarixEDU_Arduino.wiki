@@ -6,22 +6,9 @@ Please have a look on the sidebar to find the related information. This git is a
 * Basic features comparable to Arduino implemented
 * Additional underlying features implemented
   - RTC library
-  - DMA library (beta, in development)
+  - DMA library (beta, not in development)
   - Device Control Library
-* internal SD Card reader can be used
-	
-## LarixEDU V3
-The LarixEDU V3 is a Microcontrollerboard developed in cooperation with [MCI Innsbruck](https://www.mci.edu/de/).
-Its main purpose is to act as an educational multicopter flightcontroller for universities and schools.
-It should make the complex world of flightcontroller programming and using a lot easier to understand and teach.
-For this reason the needed periphery for a educational flightcontrollerboard is already on board:
-* Internal Measurement Unit (IMU)
-* CAN interface
-* Digital barometric air pressure and temperature sensor ([DPS422](https://www.infineon.com/cms/en/product/sensor/pressure-sensors/absolute-pressure-sensors-map-bap/dps422/))
-* 4 PWM outputs for Electronic speed controllers (ESC)
-* 4in1 ESC connector
-* 
-* Connector for [Raspberry Pi](https://www.raspberrypi.org/) with up to 9W power output to supply even a [Raspberry Pi B3](https://www.raspberrypi.org/products/raspberry-pi-3-model-b/) 
+* Internal SD Card reader can be used
 
 ## The XMC Microcontroller Family
 Infineon has designed the XMC microcontrollers for real-time critical applications with an industry-standard core. The microcontroller family based on ARM® Cortex®-M cores is dedicated to applications in the segments of power conversion, factory and building automation, transportation and home appliances. 
