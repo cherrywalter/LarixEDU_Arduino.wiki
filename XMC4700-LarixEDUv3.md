@@ -4,18 +4,26 @@ Its main purpose is to act as an educational multicopter flightcontroller for un
 It should make the complex world of flightcontroller programming and using a lot easier to understand and teach.
 For this reason the needed periphery for a educational flightcontrollerboard is already on board:
 * Internal Measurement Unit (IMU)
-
-* Digital barometric air pressure and temperature sensor ([DPS422](https://www.infineon.com/cms/en/product/sensor/pressure-sensors/absolute-pressure-sensors-map-bap/dps422/))
-* 4 PWM outputs for Electronic Speed Controllers (ESC) 
-* 4in1 ESC connector (6 Pin) (4 pin connector can be soldered on the lower surface)
-* 2x Connector for [Raspberry Pi](https://www.raspberrypi.org/) with up to 9W power output to supply even a [Raspberry Pi B3](https://www.raspberrypi.org/products/raspberry-pi-3-model-b/)
-* Solder pads to set power for [Raspberry Pi](https://www.raspberrypi.org/) continuous or switched
-* SD Card Connector
 * CAN interface
+* Digital barometric air pressure and temperature sensor ([DPS422](https://www.infineon.com/cms/en/product/sensor/pressure-sensors/absolute-pressure-sensors-map-bap/dps422/))
+* 4 PWM outputs for Electronic speed controllers (ESC) 
+* 4in1 ESC connector (6 Pin) (4 pin connector can be soldered on the lower surface)
+* SD Card Connector
+* 2x Connector for [Raspberry Pi](https://www.raspberrypi.org/) with up to 9W power output to supply even a [Raspberry Pi B3](https://www.raspberrypi.org/products/raspberry-pi-3-model-b/)
+* 2x Usb connector (1x Debug, 1x for USB Periphery)
+* Solder pads to set power for [Raspberry Pi](https://www.raspberrypi.org/) continuous or switched
+* Remote control 4 Pin connector can be soldered on top side
+* 4 Pin ADC/DAC can be soldered on lower side
+* 6 Pin ADC/DAC or RC pinout
+* 10 pin Debug pinout
 
 ## Microcontroller Board
-| Peripheral | Library available | Part in scematic|
-|------------|-------------------|-----------------|
-| CAN interface| No | U4 |
-| IMU | No | U6 |
-<img src="https://raw.githubusercontent.com/wiki/cherrywalter/LarixEDU_Arduino/pictures/EDUV3.jpg" width="600"> 
+| Peripheral | Library available | Aviable in Arduino | Part in schematic|
+|------------|-------------------|--------------------|----------------|
+| IMU | No | No |U6 |
+| CAN interface| No | No | U4 |
+| DPS422 | No | No | U7 |
+
+<img src="https://raw.githubusercontent.com/wiki/cherrywalter/LarixEDU_Arduino/pictures/EDUV3.jpg" width="600">
+ 
+*Larix EDU V3 topside rendering*
