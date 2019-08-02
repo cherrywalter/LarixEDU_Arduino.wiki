@@ -27,13 +27,13 @@ https://github.com/cherrywalter/LarixEDU_Arduino/releases/download/v0.1/package_
 
 ![Adding a Board JSON](https://github.com/cherrywalter/LarixEDU_Arduino/wiki/pictures/implementation/Preferences_JSON.png)
 
-To install the boards, please go now to **Tools** > **Board** > **Boards Manager...** and search for XMC. You will see options to install the board files for the microcontrollers. Click "Install" to add the boards to your Arduino IDE. beware that it is the version with additional Larix EDU V3 expansion.
+To install the boards, please go now to **Tools** > **Board** > **Boards Manager...** and search for XMC. You will see options to install the board files for the microcontrollers. Click "Install" to add the boards to your Arduino IDE. Beware that it is the version with additional Larix EDU V3 expansion.
 
 ![XMC board manager](https://github.com/cherrywalter/LarixEDU_Arduino/wiki/pictures/implementation/board_manager.PNG)
 
-In the boards list **Tools** > **Board**, you will now find the XMC microcontroller boards XMC2Go, XMC1100 Boot Kit, and XMC4700 Relax Kit.
+In the boards list **Tools** > **Board**, you will now find the XMC microcontroller boards XMC2Go, XMC1100 Boot Kit, XMC4700 Relax Kit and most important XMC4700 Larix EDU V3.
 
-![Board List](https://raw.githubusercontent.com/infineon/assets/master/Pictures/Board_List.png)
+![Board List](https://github.com/cherrywalter/LarixEDU_Arduino/wiki/pictures/implementation/Board_List.PNG)
 
 ### Different Notes
 
