@@ -13,7 +13,7 @@ If you have already installed '[DAVE™ - Development Platform for XMC™ Microc
 
 ### Integration in Arduino IDE
 
-![Preferences](https://raw.githubusercontent.com/infineon/assets/master/Pictures/Preferences.png)
+![Preferences](https://github.com/cherrywalter/LarixEDU_Arduino/wiki/pictures/implementation/Preferences.png)
 
 Paste the following URL into the 'Additional Boards Manager URLs' input field under **File** > **Preferences** to add Infineon's microcontroller boards to the Arduino IDE.
 
@@ -25,7 +25,7 @@ Nicer to copy (no clickable link):
 https://github.com/Infineon/Assets/releases/download/current/package_infineon_index.json
 ```
 
-![Adding a Board JSON](https://raw.githubusercontent.com/infineon/assets/master/Pictures/Preferences_JSON.png)
+![Adding a Board JSON](https://github.com/cherrywalter/LarixEDU_Arduino/wiki/pictures/implementation/Preferences_JSON.png)
 
 To install the boards, please go now to **Tools** > **Board** > **Boards Manager...** and search for XMC. You will see options to install the board files for the microcontrollers. Click "Install" to add the boards to your Arduino IDE.
 
