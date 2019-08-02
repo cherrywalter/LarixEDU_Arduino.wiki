@@ -1,6 +1,6 @@
 # Welcome
 Welcome to the LarixEDU_Arduino wiki! You'll find information about the currently supported board [LarixEDU V3a](https://github.com/cherrywalter/LarixEDU_Arduino/wiki/XMC4700-LarixEDUv3).
-Please have a look on the sidebar to find the related information.
+Please have a look on the sidebar to find the related information. This git is a adaption of the [Infineon XMC-for-Arduino Git] (https://github.com/Infineon/XMC-for-Arduino) for our LarixEDU V3a Board.
 
 ## Current Status
 * Basic features comparable to Arduino implemented
@@ -8,6 +8,10 @@ Please have a look on the sidebar to find the related information.
   - RTC library
   - DMA library (beta, in development)
   - Device Control Library
+* internal SD Card reader can be used
+	
+## LarixEDU V3a
+The LarixEDU V3a is a Microcontrollerboard developed in cooperation with [MCI Innsbruck](https://www.mci.edu/de/).
 
 ## The XMC Microcontroller Family
 Infineon has designed the XMC microcontrollers for real-time critical applications with an industry-standard core. The microcontroller family based on ARM® Cortex®-M cores is dedicated to applications in the segments of power conversion, factory and building automation, transportation and home appliances. 
@@ -32,6 +36,3 @@ Up to 6xCAN
 * Touch interface and LED Matrix
 * Battery-backed real-time clock with calendar function and time-based or external wake-up capabilities
 * Extended temperature range up to 125°C ambient temperature
-
-## LarixEDU V3a
-The LarixEDU V3a is a 
