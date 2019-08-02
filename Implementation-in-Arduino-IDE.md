@@ -1,12 +1,12 @@
 ## Overview
-This repository contains an expanded veriosn of the integration of [Infineon's](https://www.infineon.com/) XMC microcontrollers into the [Arduino IDE](https://www.arduino.cc/en/main/software).
+This repository contains an expanded version of the integration of [Infineon's](https://www.infineon.com/) XMC microcontrollers into the [Arduino IDE](https://www.arduino.cc/en/main/software).
 All other supported boards beside the Larix EDU V3 are described in the [original Infineon GitHub](https://github.com/Infineon/XMC-for-Arduino).
 
 ## Installation Instructions
 
 ### Prework for SEGGER J-Link
 
-In order to use the larix EDU V3 by this repository and program it, you need [SEGGER J-Link](https://www.segger.com/downloads/jlink) installed on your PC. Please follow this link [SEGGER J-Link](https://www.segger.com/downloads/jlink) and install the J-Link Software and Documentation Pack for your respective operating system (OS).
+In order to use the Larix EDU V3 and program it, you need [SEGGER J-Link](https://www.segger.com/downloads/jlink) installed on your PC. Please follow this link [SEGGER J-Link](https://www.segger.com/downloads/jlink) and install the J-Link Software and Documentation Pack for your respective operating system (OS).
 If you have already installed '[DAVE™ - Development Platform for XMC™ Microcontrollers](https://infineoncommunity.com/dave-download_ID645)', you might skip this step as you should have the respective drivers on your system.
 
 ![J-Link](https://github.com/cherrywalter/LarixEDU_Arduino/wiki/pictures/implementation/J-Link_Packages.png)
