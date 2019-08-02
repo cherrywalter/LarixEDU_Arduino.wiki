@@ -29,8 +29,6 @@ https://github.com/cherrywalter/LarixEDU_Arduino/releases/download/v0.1/package_
 
 To install the boards, please go now to **Tools** > **Board** > **Boards Manager...** and search for XMC. You will see options to install the board files for the microcontrollers. Click "Install" to add the boards to your Arduino IDE.
 
-![Infineon Board Entry](https://raw.githubusercontent.com/infineon/assets/master/Pictures/Boards_Manager_Entry.png)
-
 In the boards list **Tools** > **Board**, you will now find the XMC microcontroller boards XMC2Go, XMC1100 Boot Kit, and XMC4700 Relax Kit.
 
 ![Board List](https://raw.githubusercontent.com/infineon/assets/master/Pictures/Board_List.png)
