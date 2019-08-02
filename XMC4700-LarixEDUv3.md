@@ -25,6 +25,7 @@ For this reason the needed periphery for a educational flightcontrollerboard is 
 | PWM Outputs | No | No | P2.2-P2.5 |
 | CAN interface| No | No | U4 |
 
-<img src="https://raw.githubusercontent.com/wiki/cherrywalter/LarixEDU_Arduino/pictures/EDUV3.jpg" width="600">
+<img src="https://raw.githubusercontent.com/wiki/cherrywalter/LarixEDU_Arduino/pictures/EDUV3.jpg" width="480">
+<img src="https://raw.githubusercontent.com/wiki/cherrywalter/LarixEDU_Arduino/pictures/EDUV3_BOT.JPG" width="480">
  
 *Larix EDU V3 topside rendering*
