@@ -4,13 +4,14 @@ Its main purpose is to act as an educational multicopter flightcontroller for un
 It should make the complex world of flightcontroller programming and using a lot easier to understand and teach.
 For this reason the needed periphery for a educational flightcontrollerboard is already on board:
 * Internal Measurement Unit (IMU)
-* CAN interface
+
 * Digital barometric air pressure and temperature sensor ([DPS422](https://www.infineon.com/cms/en/product/sensor/pressure-sensors/absolute-pressure-sensors-map-bap/dps422/))
-* 4 PWM outputs for Electronic speed controllers (ESC) 
+* 4 PWM outputs for Electronic Speed Controllers (ESC) 
 * 4in1 ESC connector (6 Pin) (4 pin connector can be soldered on the lower surface)
-* SD Card Connector
 * 2x Connector for [Raspberry Pi](https://www.raspberrypi.org/) with up to 9W power output to supply even a [Raspberry Pi B3](https://www.raspberrypi.org/products/raspberry-pi-3-model-b/)
 * Solder pads to set power for [Raspberry Pi](https://www.raspberrypi.org/) continuous or switched
+* SD Card Connector
+* CAN interface
 
 ## Microcontroller Board
 | Peripheral | Library available | Part in scematic|
