@@ -3,4 +3,4 @@
 * [Implementation in Arduino IDE](https://github.com/cherrywalter/LarixEDU_Arduino/wiki/Implementation-in-Arduino-IDE)  
 * [XMC4700 LarixEDU_V3a](https://github.com/cherrywalter/LarixEDU_Arduino/wiki/XMC4700-LarixEDUv3)
     * Libraries
-		  * DSP422
+      * DSP422
