@@ -1,7 +1,7 @@
 * [Home](https://github.com/cherrywalter/LarixEDU_Arduino/wiki)
 * [Implementation in Arduino IDE](https://github.com/cherrywalter/LarixEDU_Arduino/wiki/Implementation-in-Arduino-IDE)
 * [Issues](https://github.com/cherrywalter/LarixEDU_Arduino/wiki/Issues)
-* [XMC4700 LarixEDUv3](https://github.com/cherrywalter/LarixEDU_Arduino/wiki/XMC4700-LarixEDUv3)
+* [XMC4700 LarixEDU V3](https://github.com/cherrywalter/LarixEDU_Arduino/wiki/XMC4700-LarixEDUv3)
   * [Schematics](https://github.com/cherrywalter/LarixEDU_Arduino/wiki/Schematics)
   * Libraries
     * [Pressure Sensor (DSP422)](https://github.com/cherrywalter/LarixEDU_Arduino/wiki/DSP422)
