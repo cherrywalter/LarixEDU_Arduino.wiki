@@ -21,16 +21,18 @@ For this reason the needed periphery for a educational flightcontrollerboard is 
 |------------|-------------------|--------------------|----------------|
 | ICM-20948  | no | no |U6 |
 | DPS422 | no | no | U7 |
-| PWM Outputs | No | No | P2.2-P2.5 |
-| 4 in 1 ESC (4 pin) | No | No | P11 (ESC 4in1) |
-| 4 in 1 ESC (6 pin) | No | No | P10 (ESC 4in1)|
+| PWM Outputs | no | no | P2.2-P2.5 |
+| 4 in 1 ESC (4 pin) | no | no | P11 (ESC 4in1) |
+| 4 in 1 ESC (6 pin) | no | no | P10 (ESC 4in1)|
 | Micro SD-Card Connector | Yes | Arduino Standard Library | X1 (MicroSD) |
-| CAN Interface| No | No | U4 |
-| Raspberry Pi connector | No | No | P16 (RPI1) |
-| debug USB | used for programming th Larix EDU V3| No | DEBUG |
+| CAN Interface| no | no | U4 |
+| Raspberry Pi connector | no | no | P16 (RPI1) |
+| debug USB | used for programming th Larix EDU V3| no | DEBUG |
 | USB | no | no | USB |
 | 4 pin DAC/ADC | no | no | P12 (DAC/ADC) |
-| 4 pin RC connector | No | No | P7 (RC) |
+| 4 pin RC connector | no | no | P7 (RC) |
+| 10 pin debug output | no | no | P3 (debug) |
+| solder pads for Raspberry Pi Power |  |  | J2 |
 
 <p float="middle">
   <img src="https://raw.githubusercontent.com/wiki/cherrywalter/LarixEDU_Arduino/pictures/EDU_V3_Pictures/EDUV3_TOP.jpg" width="350" />
