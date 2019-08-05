@@ -27,8 +27,8 @@ For this reason the needed periphery for a educational flightcontrollerboard is 
 | Micro SD-Card Connector | Arduino Standard Library | Yes | X1 |
 
 <p float="left">
-  <img src="https://raw.githubusercontent.com/wiki/cherrywalter/LarixEDU_Arduino/pictures/EDUV3.jpg" width="350" />
-  <img src="https://raw.githubusercontent.com/wiki/cherrywalter/LarixEDU_Arduino/pictures/EDUV3_BOT.JPG" width="350" /> 
+  <img src="https://raw.githubusercontent.com/wiki/cherrywalter/LarixEDU_Arduino/pictures/EDU_V3_Pictures/EDUV3_TOP.jpg" width="350" />
+  <img src="https://raw.githubusercontent.com/wiki/cherrywalter/LarixEDU_Arduino/pictures/EDU_V3_Pictures/EDUV3_BOT.JPG" width="350" /> 
 </p>
  
 *Larix EDU V3 topside rendering*
