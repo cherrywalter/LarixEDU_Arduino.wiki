@@ -35,6 +35,8 @@ In the boards list **Tools** > **Board**, you will now find the XMC microcontrol
 
 ![Board List](https://github.com/cherrywalter/LarixEDU_Arduino/wiki/pictures/implementation/Board_List.PNG)
 
+**IMPORTANT** Use the Debug USB port to flash the Larix EDU V3. The other port does not work.
+
 ### Different Notes
 
 * **Note: This will only work for Arduino IDE >=1.5**
