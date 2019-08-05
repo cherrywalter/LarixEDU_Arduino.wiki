@@ -7,24 +7,24 @@ For this reason the needed periphery for a educational flightcontrollerboard is 
 * Digital barometric air pressure and temperature sensor ([DPS422](https://www.infineon.com/cms/en/product/sensor/pressure-sensors/absolute-pressure-sensors-map-bap/dps422/))
 * 4 PWM outputs for electronic speed controllers (ESC) 
 * 4in1 ESC connector (6 or 4 Pin)
-* micro SD card connector
+* microSD card connector
 * CAN interface
 * 2x Connector for [Raspberry Pi](https://www.raspberrypi.org/) with up to 9W power output to supply even a [Raspberry Pi B3](https://www.raspberrypi.org/products/raspberry-pi-3-model-b/)
 * 2x USB connector (1x debug, 1x for USB periphery)
 * 4 pin DAC/ADC
 * 4 pin RC connector
 * 10 pin debug pinout
-* Solder pads to set power for [Raspberry Pi](https://www.raspberrypi.org/) continuous or switched
+* solder pads to set power for [Raspberry Pi](https://www.raspberrypi.org/) continuous or switched
 
 ## Microcontroller Board
 | Peripheral | Aviable in Arduino | Library Available | Part in Schematic |
 |------------|-------------------|--------------------|----------------|
 | ICM-20948  | no | no |U6 |
 | DPS422 | no | no | U7 |
-| PWM Outputs | no | no | P2.2-P2.5 |
+| PWM outputs | no | no | P2.2-P2.5 |
 | 4 in 1 ESC (4 pin) | no | no | P11 (ESC 4in1) |
 | 4 in 1 ESC (6 pin) | no | no | P10 (ESC 4in1)|
-| Micro SD-Card Connector | Yes | Arduino Standard Library | X1 (MicroSD) |
+| microSD card bonnector | yes | [Arduino Standard Library](https://www.arduino.cc/en/Reference/SD) | X1 (MicroSD) |
 | CAN Interface| no | no | U4 |
 | Raspberry Pi connector | no | no | P16 (RPI1) |
 | debug USB | used for programming th Larix EDU V3| no | DEBUG |
@@ -32,7 +32,7 @@ For this reason the needed periphery for a educational flightcontrollerboard is 
 | 4 pin DAC/ADC | no | no | P12 (DAC/ADC) |
 | 4 pin RC connector | no | no | P7 (RC) |
 | 10 pin debug output | no | no | P3 (debug) |
-| solder pads for Raspberry Pi Power |  |  | J2 |
+| solder pads for Raspberry Pi power |  |  | J2 |
 
 <p float="middle">
   <img src="https://raw.githubusercontent.com/wiki/cherrywalter/LarixEDU_Arduino/pictures/EDU_V3_Pictures/EDUV3_TOP.jpg" width="350" />
