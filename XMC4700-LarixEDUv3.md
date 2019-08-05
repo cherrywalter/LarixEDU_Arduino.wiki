@@ -24,7 +24,7 @@ For this reason the needed periphery for a educational flightcontrollerboard is 
 | PWM outputs | no | no | P2.2-P2.5 |
 | 4 in 1 ESC (4 pin) | no | no | P11 (ESC 4in1) |
 | 4 in 1 ESC (6 pin) | no | no | P10 (ESC 4in1)|
-| microSD card bonnector | yes | [Arduino Standard Library](https://www.arduino.cc/en/Reference/SD) | X1 (MicroSD) |
+| microSD card bonnector | yes | [Arduino Standard SD Library](https://www.arduino.cc/en/Reference/SD) | X1 (MicroSD) |
 | CAN Interface| no | no | U4 |
 | Raspberry Pi connector | no | no | P16 (RPI1) |
 | debug USB | used for programming th Larix EDU V3| no | DEBUG |
