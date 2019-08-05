@@ -4,8 +4,8 @@ This Table gives an overview about the pin numbering in the Arduino IDE, the cor
 |-------------------|--------------|----------|
 | 0 | P2.15 | RASPI_GPIO13 |
 | 1 | P2.14 | RASPI_GPIO19 |
-| 2 | P1.0 | green LED (D7) |
-| 3 | P1.1 | yellow LED (D8) |
-| 4 | P1.8 | CAN_RxD |
+| 2 or LED1 or LEDBUILTIN | P1.0 | green LED (D7) |
+| 3 or LED2 | P1.1 | yellow LED (D8) |
+| 4 or LED3| P1.8 | red LED (D9) |
 | 5 | 2.12 | not used |
 |
