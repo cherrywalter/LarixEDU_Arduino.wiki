@@ -28,8 +28,8 @@ For this reason the needed periphery for a educational flightcontrollerboard is 
 | CAN Interface| No | No | U4 |
 | Raspberry Pi connector | No | No | P16 (RPI1) |
 | debug USB | used for programming th Larix EDU V3| No | DEBUG |
-| USB | No | No | USB |
-| 4 pin DAC/ADC | No | No | P12 (DAC/ADC) |
+| USB | no | no | USB |
+| 4 pin DAC/ADC | no | no | P12 (DAC/ADC) |
 | 4 pin RC connector | No | No | P7 (RC) |
 
 <p float="middle">
