@@ -12,24 +12,25 @@ For this reason the needed periphery for a educational flightcontrollerboard is 
 * 2x Connector for [Raspberry Pi](https://www.raspberrypi.org/) with up to 9W power output to supply even a [Raspberry Pi B3](https://www.raspberrypi.org/products/raspberry-pi-3-model-b/)
 * 2x USB connector (1x debug, 1x for USB periphery)
 * 4 pin DAC/ADC
-* 4 pin RC pinout
+* 4 pin RC connector
 * 10 pin debug pinout
 * Solder pads to set power for [Raspberry Pi](https://www.raspberrypi.org/) continuous or switched
 
 ## Microcontroller Board
 | Peripheral | Aviable in Arduino | Library Available | Part in Schematic |
 |------------|-------------------|--------------------|----------------|
-| ICM-20948  | No | No |U6 |
-| DPS422 | No | No | U7 |
+| ICM-20948  | no | no |U6 |
+| DPS422 | no | no | U7 |
 | PWM Outputs | No | No | P2.2-P2.5 |
-| 4 in 1 ESC (4 pin) | No | No | P11 |
-| 4 in 1 ESC (6 pin) | No | No | P10 |
-| Micro SD-Card Connector | Yes | Arduino Standard Library | X1 |
+| 4 in 1 ESC (4 pin) | No | No | P11 (ESC 4in1) |
+| 4 in 1 ESC (6 pin) | No | No | P10 (ESC 4in1)|
+| Micro SD-Card Connector | Yes | Arduino Standard Library | X1 (MicroSD) |
 | CAN Interface| No | No | U4 |
 | Raspberry Pi connector | No | No | P16 (RPI1) |
-| debug USB | used for | No | DEBUG |
-| USB |  | USB |  |
-| 4 pin 
+| debug USB | used for programming th Larix EDU V3| No | DEBUG |
+| USB | No | No | USB |
+| 4 pin DAC/ADC | No | No | P12 (DAC/ADC) |
+| 4 pin RC connector | No | No | P7 (RC) |
 
 <p float="middle">
   <img src="https://raw.githubusercontent.com/wiki/cherrywalter/LarixEDU_Arduino/pictures/EDU_V3_Pictures/EDUV3_TOP.jpg" width="350" />
