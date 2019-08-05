@@ -23,7 +23,8 @@ For this reason the needed periphery for a educational flightcontrollerboard is 
 | IMU | No | No |U6 |
 | DPS422 | No | No | U7 |
 | PWM Outputs | No | No | P2.2-P2.5 |
-| CAN interface| No | No | U4 |
+| CAN Interface| No | No | U4 |
+| Micro SD-Card Connector | Arduino Standard Library | Yes | X1 |
 
 <p float="left">
   <img src="https://raw.githubusercontent.com/wiki/cherrywalter/LarixEDU_Arduino/pictures/EDUV3.jpg" width="350" />
