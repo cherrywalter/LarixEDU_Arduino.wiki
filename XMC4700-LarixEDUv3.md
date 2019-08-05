@@ -27,7 +27,7 @@ For this reason the needed periphery for a educational flightcontrollerboard is 
 | microSD card bonnector | yes | [Arduino Standard SD Library](https://www.arduino.cc/en/Reference/SD) | X1 (MicroSD) |
 | CAN Interface| no | no | U4 |
 | Raspberry Pi connector | no | no | P16 (RPI1) |
-| debug USB | used for programming th Larix EDU V3| no | DEBUG |
+| debug USB | used for programming Larix EDU V3| no | DEBUG |
 | USB | no | no | USB |
 | 4 pin DAC/ADC | no | no | P12 (DAC/ADC) |
 | 4 pin RC connector | no | no | P7 (RC) |
