@@ -1,4 +1,4 @@
-One of the big benefits of the Larix EDU V3 is ther internal SD card reader for dataloging or -transfer.
+One of the big benefits of the Larix EDU V3 is ther internal SD card reader for data logging or -transfer.
 The following pins correspond to the SD card reader:
 
 |Arduino pin | XMC 4700 pin | function |
