@@ -1,6 +1,10 @@
 ## Overview
-One of the big benefits of the Larix EDU V3 is the internal SD card reader for data logging or -transfer.
+One of the big benefits of the Larix EDU V3 is the internal SD card reader for data logging or -transfer. The [Arduino Standard SD Library](https://www.arduino.cc/en/Reference/SD) can be used to achieve this.
 
+Simply use `SD.begin(28)` instead of `SD.begin()` in your program since SD chip select pin at the Larix EDU is pin 28
+
+
+## Pin Numbering/Assignment
 The following pins correspond to the SD card reader:
 
 |Arduino pin number/label | XMC 4700 pin | function |
