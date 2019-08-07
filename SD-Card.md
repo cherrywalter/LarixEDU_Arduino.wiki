@@ -1,5 +1,5 @@
 ## Overview
-One of the big benefits of the Larix EDU V3 is the internal SD card reader for data logging or -transfer. The [Arduino Standard SD Library](https://www.arduino.cc/en/Reference/SD) can be used to achieve this.
+One of the big benefits of the Larix EDU V3 is the internal SD card reader for data logging or -transfer. The Larix EDU V3 is compatible to the [Arduino Standard SD Library](https://www.arduino.cc/en/Reference/SD) so there is just one minor change necessary to access the SD card.
 
 Simply use `SD.begin(28)` instead of `SD.begin()` in your program, since SD chip select pin at the Larix EDU is pin 28.
 
