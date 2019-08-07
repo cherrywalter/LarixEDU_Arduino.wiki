@@ -13,3 +13,5 @@ This Table gives an overview about the pin numbering in the Arduino IDE, the cor
 | 29 | P3.5 | SD MOSI |
 | 30 | P4.0 | SD MISO |
 | 31 | P3.6 | SD SCK |
+| 32 | P1.6 | SD_DAT_1 |
+| 33 | P1.7 | SD_DAT_2 |
