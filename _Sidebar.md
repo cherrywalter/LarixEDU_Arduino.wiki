@@ -5,5 +5,5 @@
   * [Schematics](https://github.com/cherrywalter/LarixEDU_Arduino/wiki/Schematics)
   * [Arduino Pin Out](https://github.com/cherrywalter/LarixEDU_Arduino/wiki/Arduino-Pin-Out)
   * Libraries
-    * [Pressure Sensor (DSP422)](https://github.com/cherrywalter/LarixEDU_Arduino/wiki/DSP422)
+    * [Pressure Sensor (DPS422)](https://github.com/cherrywalter/LarixEDU_Arduino/wiki/DPS422)
     * [IMU (ICM20948)](https://github.com/cherrywalter/LarixEDU_Arduino/wiki/ICM-20948)
