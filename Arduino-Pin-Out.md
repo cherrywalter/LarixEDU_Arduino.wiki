@@ -1,3 +1,4 @@
+## Pin out Table
 This Table gives an overview about the pin numbering in the Arduino IDE, the corresponding pins on the XMC and how the pin is connected on the Larix EDU V3
 
 |Pin in Arduino IDE | XMC pin name | function |
@@ -15,3 +16,5 @@ This Table gives an overview about the pin numbering in the Arduino IDE, the cor
 | 31 | P3.6 | SD SCK |
 | 32 | P1.6 | SD_DAT_1 |
 | 33 | P1.7 | SD_DAT_2 |
+
+## Raspi connector Pin Mapping
