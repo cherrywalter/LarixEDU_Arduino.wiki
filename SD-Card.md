@@ -3,7 +3,7 @@ One of the big benefits of the Larix EDU V3 is the internal SD card reader for d
 
 The following pins correspond to the SD card reader:
 
-|Arduino pin number7label | XMC 4700 pin | function |
+|Arduino pin number/label | XMC 4700 pin | function |
 |------------|--------------|----------|
 | 28 | P4.1 | SD CS |
 | 29 | P3.5 | SD MOSI |
