@@ -7,4 +7,4 @@
   * Libraries
     * [Pressure Sensor (DPS422)](https://github.com/cherrywalter/LarixEDU_Arduino/wiki/DPS422)
     * [IMU (ICM20948)](https://github.com/cherrywalter/LarixEDU_Arduino/wiki/ICM-20948)
-		* [SD Card[(https://github.com/cherrywalter/LarixEDU_Arduino/wiki/SD-Card)
+    * [SD Card](https://github.com/cherrywalter/LarixEDU_Arduino/wiki/SD-Card)
