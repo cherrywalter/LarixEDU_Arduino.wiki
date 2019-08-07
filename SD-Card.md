@@ -9,4 +9,4 @@ The following pins correspond to the SD card reader:
 | 31 | P3.6 | SD SCK |
 
 
-[SD card example download](https://github.com/cherrywalter/LarixEDU_Arduino/raw/master/ExampleProjects/SDCard_ReadWrite/SDCard_ReadWrite.ino)
+[SD card read write example download](https://github.com/cherrywalter/LarixEDU_Arduino/raw/master/ExampleProjects/SDCard_ReadWrite/SDCard_ReadWrite.ino)
