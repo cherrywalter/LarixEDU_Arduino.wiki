@@ -9,3 +9,7 @@ This Table gives an overview about the pin numbering in the Arduino IDE, the cor
 | 4 or LED3| P1.2 | red LED (D9) |
 | 5 | P1.8 | CAN_RxD |
 | 6 | P1.9 | CAN_TxD |
+| 28 | P4.1 | SD chip select |
+| 29 | P3.5 | SD MOSI |
+| 30 | P4.0 | SD MISO |
+| 31 | P3.6 | SD SCK |
