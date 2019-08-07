@@ -13,7 +13,7 @@ The following pins correspond to the SD card reader:
 ## Examples
 
 ### SD card read/write example
-```
+``` cpp
 #include <SPI.h>
 #include <SD.h>
 
