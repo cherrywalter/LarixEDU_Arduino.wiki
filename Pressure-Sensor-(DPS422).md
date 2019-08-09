@@ -21,5 +21,8 @@ To install it simply download the library (as .zip) from the [Infineon GitHub fo
 After this add the library clicking Sketch->Include Library->Add .ZIP Library...  in your Arduino IDE and selecting the downloaded .zip library file. After this a short Message "Library added to your libraries. Check 'include library' menu" appears at the left corner above the black output area in your Arduino IDE.
 
 ## Use
+The library is located in ` C:\Users\%CurrentUser%\AppData\Local\Arduino15\packages\Infineon\hardware\arm\0.1.0\libraries\Wire `. The folder` C:\Users\%CurrentUser%\AppData\Local\Arduino15\packages\Infineon\hardware\arm\0.1.0\libraries\Wire\src\utility ` contains all relevant settings regarding the pins of the XMC4700, which are used for I2C. IF you want to use more than one I2C connection you can also use Wire1 as object for the connection. But since just one I2C bus is connected to the XMC4700 it is not necessary.
+
+
 
 ## Examples
