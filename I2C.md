@@ -8,4 +8,4 @@ The Larix EDU V3 has an I2C bus connecting the [XMC4700](https://www.infineon.co
 | 21 | P5.2 | RPI_SCL/DPS422_CL/IMU_SCL |
 
 ## Use
-Since the XMC wire library is working like Arduino standard SD library please use [this link](https://www.arduino.cc/en/Reference/Wire) for a detailed description about how to use this library.
+Since the adapted XMC wire library is working like Arduino standard SD library (same syntax) please use [this link](https://www.arduino.cc/en/Reference/Wire) for a detailed description about how to use this library.
