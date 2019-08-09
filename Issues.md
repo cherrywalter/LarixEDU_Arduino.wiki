@@ -3,7 +3,7 @@
 ## Program Library
 * Arduino 1.8.0 IDE might have problems with the XMC-for-Arduino releases, please update to the newest one
 
-## other librarys
+## other libraries
 * the interrupt function of the DPS422 has not been tested and therefore not known to work
 
 ## GitHub
