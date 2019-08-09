@@ -14,9 +14,7 @@ The following pins correspond to the DPS422:
 | 35 | P2.6 | DPS422_INT |
 
 ## Installation
-To install it simply download the library (as .zip) from the [Infineon GitHub](https://github.com/Infineon/DPS422-Library-Arduino) or use this link
-
-[Download DPS422 Arduino Library](https://github.com/Infineon/DPS422-Library-Arduino/archive/master.zip)
+To install it simply download the library (as .zip) from the [Infineon GitHub for the DPS422 Arduino implementation](https://github.com/Infineon/DPS422-Library-Arduino) or use [this download link](https://github.com/Infineon/DPS422-Library-Arduino/archive/master.zip).
 
 After this add the library clicking Sketch->Include Library->Add .ZIP Library...  in your Arduino IDE and selecting the downloaded .zip library file. After this a short Message "Library added to your libraries. Check 'include library' menu" appears at the left corner above the black output area in your Arduino IDE.
 
