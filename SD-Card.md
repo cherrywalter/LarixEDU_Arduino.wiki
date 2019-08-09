@@ -5,8 +5,6 @@ Simply use `SD.begin(28)` instead of `SD.begin()` in your program, since SD chip
 
 
 ## Pin Numbering/Assignment
-The following pins correspond to the SD card reader:
-
 |Arduino pin number/label | XMC 4700 pin | function |
 |------------|--------------|----------|
 | 28 | P4.1 | SD SS |
