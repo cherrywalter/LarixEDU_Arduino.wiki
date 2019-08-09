@@ -16,6 +16,9 @@ The following pins correspond to the SD card reader:
 | 32 | P1.6 | SD_DAT_1 |
 | 33 | P1.7 | SD_DAT_2 |
 
+## Use
+Since the Arduino standard SD library can be used please use [this link](https://www.arduino.cc/en/Reference/SD) for a detailed description about how to use this library. 
+
 ## Examples
 
 ### SD card read/write example
