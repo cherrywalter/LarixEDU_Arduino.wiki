@@ -10,6 +10,7 @@ Please have a look on the sidebar to find the related information. This git is a
   - Device Control Library
 * Internal SD Card reader can be used
 * I2C is finally implemented and DPS422 can be used
+* Arduino Serial monitor for debugging can now be used
 
 ## The XMC Microcontroller Family
 Infineon has designed the XMC microcontrollers for real-time critical applications with an industry-standard core. The microcontroller family based on ARM® Cortex®-M cores is dedicated to applications in the segments of power conversion, factory and building automation, transportation and home appliances. 
