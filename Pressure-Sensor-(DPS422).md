@@ -5,7 +5,12 @@ The [DPS422](https://www.infineon.com/cms/en/product/sensor/pressure-sensors/abs
 
 
 ## Pin Numbering/Assignment
-The following pins correspond to the DPS422 reader:
+The following pins correspond to the DPS422:
+|Arduino pin number/label | XMC 4700 pin | function |
+|------------|--------------|----------|
+| 20 | P5.0 | RPI_SDA/DSP422_SDA/IMU_SDA |
+| 21 | P5.2 | RPI_SCL/DSP422_SCL/IMU_SCL |
+| 35 | P2.6 | DPS_INT |
 
 ## Installation
 To install it simply download the library (as .zip) from the [Infineon GitHub](https://github.com/Infineon/DPS422-Library-Arduino) or use this link
