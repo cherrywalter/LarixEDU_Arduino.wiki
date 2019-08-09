@@ -13,6 +13,8 @@ The following pins correspond to the DPS422:
 | 21 | P5.2 | DSP422_SCL |
 | 35 | P2.6 | DPS422_INT |
 
+The pin 35 can be used as interrrupt pin but has yet not been tested.
+
 ## Installation
 To install it simply download the library (as .zip) from the [Infineon GitHub for the DPS422 Arduino implementation](https://github.com/Infineon/DPS422-Library-Arduino) or use [this download link](https://github.com/Infineon/DPS422-Library-Arduino/archive/master.zip).
 
