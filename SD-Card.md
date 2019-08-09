@@ -13,6 +13,7 @@ Simply use `SD.begin(28)` instead of `SD.begin()` in your program, since SD chip
 | 31 | P3.6 | SD SCK |
 | 32 | P1.6 | SD_DAT_1 |
 | 33 | P1.7 | SD_DAT_2 |
+| 34 | P1.10 | SD_CD |
 
 ## Use
 Since the Arduino standard SD library can be used please use [this link](https://www.arduino.cc/en/Reference/SD) for a detailed description about how to use this library. 
