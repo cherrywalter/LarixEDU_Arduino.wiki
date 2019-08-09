@@ -18,4 +18,6 @@ To install it simply download the library (as .zip) from the [Infineon GitHub fo
 
 After this add the library clicking Sketch->Include Library->Add .ZIP Library...  in your Arduino IDE and selecting the downloaded .zip library file. After this a short Message "Library added to your libraries. Check 'include library' menu" appears at the left corner above the black output area in your Arduino IDE.
 
+## Use
+
 ## Examples
