@@ -9,7 +9,7 @@ The following pins correspond to the SD card reader:
 
 |Arduino pin number/label | XMC 4700 pin | function |
 |------------|--------------|----------|
-| 28 | P4.1 | SD chip select |
+| 28 | P4.1 | SD SS |
 | 29 | P3.5 | SD MOSI |
 | 30 | P4.0 | SD MISO |
 | 31 | P3.6 | SD SCK |
