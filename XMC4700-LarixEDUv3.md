@@ -20,7 +20,7 @@ For this reason the needed periphery for a educational flightcontrollerboard is 
 | Peripheral | Aviable in Arduino | Library Available | Part in Schematic |
 |------------|-------------------|--------------------|----------------|
 | ICM-20948  | no | no |U6 |
-| DPS422 | no | no | U7 |
+| DPS422 | yes | no | U7 |
 | PWM outputs | no | no | P2.2-P2.5 |
 | 4 in 1 ESC (4 pin) | no | no | P11 (ESC 4in1) |
 | 4 in 1 ESC (6 pin) | no | no | P10 (ESC 4in1)|
