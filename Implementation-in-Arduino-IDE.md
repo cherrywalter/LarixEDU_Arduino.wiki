@@ -1,7 +1,3 @@
-## Overview
-This repository contains an expanded version of the integration of [Infineon's](https://www.infineon.com/) XMC microcontrollers into the [Arduino IDE](https://www.arduino.cc/en/main/software).
-All other supported boards beside the Larix EDU V3 are described in the [original Infineon GitHub](https://github.com/Infineon/XMC-for-Arduino).
-
 ## Installation Instructions
 
 ### Prework for SEGGER J-Link
