@@ -9,7 +9,7 @@ The Larix EDU V3 has an I2C bus connecting the [XMC4700](https://www.infineon.co
 
 
 ## Installation
- The adapted library is installed simultaneously with the XMC boards during the [installation of the Infineon's XMC Microcontroller with Larix EDU V3 expansion - Package](https://github.com/cherrywalter/LarixEDU_Arduino/wiki/Implementation-in-Arduino-IDE).
+The adapted wire library for the XMC family is installed simultaneously with the XMC boards during the [installation of the Infineon's XMC Microcontroller with Larix EDU V3 expansion - Package](https://github.com/cherrywalter/LarixEDU_Arduino/wiki/Implementation-in-Arduino-IDE).
 
 ## Use
 Since the adapted XMC wire library is working like Arduino standard SD library (same syntax) please use [this link](https://www.arduino.cc/en/Reference/Wire) for a detailed description about how to use this library.
