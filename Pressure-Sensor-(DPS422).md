@@ -9,9 +9,9 @@ The following pins correspond to the DPS422:
 
 | Arduino pin number/label | XMC 4700 pin | function |
 |------------|--------------|----------|
-| 20 | P5.0 | RPI_SDA/DSP422_SDA/IMU_SDA |
-| 21 | P5.2 | RPI_SCL/DSP422_SCL/IMU_SCL |
-| 35 | P2.6 | DPS_INT |
+| 20 | P5.0 | DSP422_SDA |
+| 21 | P5.2 | DSP422_SCL |
+| 35 | P2.6 | DPS422_INT |
 
 ## Installation
 To install it simply download the library (as .zip) from the [Infineon GitHub](https://github.com/Infineon/DPS422-Library-Arduino) or use this link
