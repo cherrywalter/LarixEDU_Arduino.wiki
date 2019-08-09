@@ -5,7 +5,9 @@ The [DPS422](https://www.infineon.com/cms/en/product/sensor/pressure-sensors/abs
 ## Pin connections
 
 ## Installation
-To install it simply download the library from the [Infineon GitHub](https://github.com/Infineon/DPS422-Library-Arduino) or use this link
+To install it simply download the library (as .zip) from the [Infineon GitHub](https://github.com/Infineon/DPS422-Library-Arduino) or use this link
 
 [Download DPS422 Arduino Library](https://github.com/Infineon/DPS422-Library-Arduino/archive/master.zip)
+
+After this add the library clicking Sketch->Include Library->Add .ZIP Library...  in your Arduino IDE and selecting the downloaded .zip library file. After this a short Message "Library added to your libraries. Check 'include library' menu" appears at the left corner above the black output area in your Arduino IDE.
 
