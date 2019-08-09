@@ -6,3 +6,5 @@ The [DPS422](https://www.infineon.com/cms/en/product/sensor/pressure-sensors/abs
 
 ## Library
 We use the [Arduino library published on an Infineon GitHub](https://github.com/Infineon/DPS422-Library-Arduino).
+
+[Download DPS422 Arduino Library](https://github.com/Infineon/DPS422-Library-Arduino/archive/master.zip)
