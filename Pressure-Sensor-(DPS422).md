@@ -6,7 +6,8 @@ The [DPS422](https://www.infineon.com/cms/en/product/sensor/pressure-sensors/abs
 
 ## Pin Numbering/Assignment
 The following pins correspond to the DPS422:
-|Arduino pin number/label | XMC 4700 pin | function |
+
+| Arduino pin number/label | XMC 4700 pin | function |
 |------------|--------------|----------|
 | 20 | P5.0 | RPI_SDA/DSP422_SDA/IMU_SDA |
 | 21 | P5.2 | RPI_SCL/DSP422_SCL/IMU_SCL |
