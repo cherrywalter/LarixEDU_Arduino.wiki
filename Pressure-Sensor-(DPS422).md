@@ -4,7 +4,8 @@ The [DPS422](https://www.infineon.com/cms/en/product/sensor/pressure-sensors/abs
 
 
 
-## Pin connections
+## Pin Numbering/Assignment
+The following pins correspond to the DPS422 reader:
 
 ## Installation
 To install it simply download the library (as .zip) from the [Infineon GitHub](https://github.com/Infineon/DPS422-Library-Arduino) or use this link
