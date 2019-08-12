@@ -26,3 +26,4 @@ The library is located in ` C:\Users\%CurrentUser%\AppData\Local\Arduino15\packa
 
 ## Examples
 There are several examples included in the library. They can be accessed after the library is installed.
+**Note*** Only the I2C examples will work since the sensor is not connected via SPI.
