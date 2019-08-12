@@ -4,7 +4,7 @@ Its main purpose is to act as an educational multicopter flightcontroller for un
 It should make the complex world of flightcontroller programming and using a lot easier to understand and teach.
 For this reason the needed periphery for a educational flightcontrollerboard is already on board:
 * Internal Measurement Unit ([ICM-20948](https://www.invensense.com/products/motion-tracking/9-axis/icm-20948/))
-* Digital barometric air pressure and temperature sensor ([DPS422](https://www.infineon.com/cms/en/product/sensor/pressure-sensors/absolute-pressure-sensors-map-bap/dps422/))
+* Digital barometric air pressure and temperature sensor ([DPS310](https://www.infineon.com/cms/de/product/sensor/pressure-sensors/absolute-pressure-sensors-map-bap/dps310/))
 * 4 PWM outputs for electronic speed controllers (ESC) 
 * 4in1 ESC connector (6 or 4 Pin)
 * microSD card connector
