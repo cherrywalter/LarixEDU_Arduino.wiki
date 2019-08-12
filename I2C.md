@@ -4,8 +4,8 @@ The Larix EDU V3 has an I2C bus connecting the [XMC4700](https://www.infineon.co
 ## Pin Numbering/Assignment
 | Arduino pin number/label | XMC 4700 pin | function |
 |------------|--------------|----------|
-| 20 | P5.0 | RPI_SDA/DPS422_SDA/IMU_SDA |
-| 21 | P5.2 | RPI_SCL/DPS422_CL/IMU_SCL |
+| 20 | P5.0 | RPI_SDA/DPS310_SDA/IMU_SDA |
+| 21 | P5.2 | RPI_SCL/DPS310_CL/IMU_SCL |
 
 
 ## Installation
