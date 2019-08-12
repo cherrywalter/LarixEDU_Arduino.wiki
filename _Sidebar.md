@@ -6,6 +6,6 @@
   * [Arduino Pin Out](https://github.com/cherrywalter/LarixEDU_Arduino/wiki/Arduino-Pin-Out)
   * Libraries
     * [I2C](https://github.com/cherrywalter/LarixEDU_Arduino/wiki/I2C)
-    * [Pressure Sensor (DPS310)](https://github.com/cherrywalter/LarixEDU_Arduino/wiki/Pressure-Sensor-(DPS422))
+    * [Pressure Sensor (DPS310)](https://github.com/cherrywalter/LarixEDU_Arduino/wiki/Pressure-Sensor-(DPS310))
     * [IMU (ICM20948)](https://github.com/cherrywalter/LarixEDU_Arduino/wiki/ICM-20948)
     * [SD Card](https://github.com/cherrywalter/LarixEDU_Arduino/wiki/SD-Card)
