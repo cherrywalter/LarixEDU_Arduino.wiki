@@ -8,8 +8,8 @@ The following pins correspond to the DPS310:
 
 | Arduino pin number/label | XMC 4700 pin | function |
 |------------|--------------|----------|
-| 20 | P5.0 | DSP310_SDA |
-| 21 | P5.2 | DSP310_SCL |
+| 20 | P5.0 | DPS310_SDA |
+| 21 | P5.2 | DPS310_SCL |
 | 35 | P2.6 | DPS310_INT |
 
 The pin 35 can be used as interrrupt pin but has yet not been tested.
