@@ -20,5 +20,3 @@ Since the Arduino standard SD library can be used please use [this link](https:/
 
 ## Examples
 All in the arduino installation included SD-Card examples are tested and known to work.
-
-**Important:** The chip select pin a the Larix EDU V3 is pin 28 in the Arduino IDE. You might have to change this if you test any of the examples.
