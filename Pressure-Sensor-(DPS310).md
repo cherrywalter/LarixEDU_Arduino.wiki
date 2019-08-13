@@ -26,7 +26,7 @@ The library is located in ` C:\Users\%CurrentUser%\AppData\Local\Arduino15\packa
 
 ## Examples
 There are several examples included in the library. They can be accessed after the library is installed.
-The following examples are known to work:
+The following examples are known to work "out of the box":
 * i2c_command
 * i2c_background
 *
