@@ -42,3 +42,4 @@ This Table gives an overview about the pin numbering in the Arduino IDE, the cor
 
 ## Raspi connector Pin Mapping
 ![](https://raw.githubusercontent.com/wiki/cherrywalter/LarixEDU_Arduino/pictures\Larix_EDU_V3_Raspi_pin_out\Larix_EDU_V3_Raspi_pin_out.PNG)
+https://raw.githubusercontent.com/wiki/cherrywalter/LarixEDU_Arduino/pictures\Larix_EDU_V3_Raspi_pin_out\Larix_EDU_V3_Raspi_pin_out.png
