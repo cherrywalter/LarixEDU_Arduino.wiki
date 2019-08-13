@@ -19,7 +19,7 @@ For this reason the needed periphery for a educational flightcontrollerboard is 
 ## Microcontroller Board
 | Peripheral | Aviable in Arduino | Library Available | Part in Schematic |
 |------------|-------------------|--------------------|----------------|
-| ICM-20948  | no | no |U6 |
+| ICM-20948  | yes | no |U6 |
 | DPS310 | yes | no | U7 |
 | PWM outputs | no | no | P2.2-P2.5 |
 | 4 in 1 ESC (4 pin) | no | no | P11 (ESC 4in1) |
