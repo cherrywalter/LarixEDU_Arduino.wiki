@@ -20,11 +20,11 @@ For this reason the needed periphery for a educational flightcontrollerboard is 
 | Peripheral | Aviable in Arduino | Library Available | Part in Schematic |
 |------------|-------------------|--------------------|----------------|
 | ICM-20948  | yes | no |U6 |
-| DPS310 | yes | no | U7 |
+| DPS310 | yes | [Infineon DPS310 Arduino Library](https://github.com/Infineon/DPS310-Pressure-Sensor) | U7 |
 | PWM outputs | no | no | P2.2-P2.5 |
 | 4 in 1 ESC (4 pin) | no | no | P11 (ESC 4in1) |
 | 4 in 1 ESC (6 pin) | no | no | P10 (ESC 4in1)|
-| microSD card bonnector | yes | [Arduino Standard SD Library](https://www.arduino.cc/en/Reference/SD) | X1 (MicroSD) |
+| microSD card connector | yes | [Arduino Standard SD Library](https://www.arduino.cc/en/Reference/SD) | X1 (MicroSD) |
 | CAN Interface| no | no | U4 |
 | Raspberry Pi connector | no | no | P16 (RPI1) |
 | debug USB | used for programming Larix EDU V3| no | DEBUG |
