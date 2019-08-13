@@ -5,7 +5,7 @@ Please have a look on the sidebar to find the related information. This git is a
 ## Current Status
 * Basic features comparable to Arduino implemented
 * Internal SD Card reader can be used
-* I2C is finally implemented and DPS310 can be used
+* I2C is finally implemented and DPS310 and IMU can be used
 * Arduino Serial monitor for debugging can now be used
 
 ## The XMC Microcontroller Family
