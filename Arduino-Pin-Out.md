@@ -23,8 +23,8 @@ This Table gives an overview about the pin numbering in the Arduino IDE, the cor
 | 17 | P0.5 | RPI_MISO |
 | 18 | P0.6 | RPI_CS0 |
 | 19 | P0.11 | RPI_SCLK |
-| 20 | P5.0 | RPI_SDA/DPS422_SDA/IMU_SDA |
-| 21 | P5.2 | RPI_SCL/DPS422_SCL/IMU_SCL |
+| 20 | P5.0 | RPI_SDA/DPS310_SDA/IMU_SDA |
+| 21 | P5.2 | RPI_SCL/DPS310_SCL/IMU_SCL |
 | 22 | P2.5 | PWM1 |
 | 23 | P2.4 | PWM2 |
 | 24 | P2.3 | PWM3 |
