@@ -41,4 +41,5 @@ This Table gives an overview about the pin numbering in the Arduino IDE, the cor
 | 35 | P2.6 | DPS_INT |
 
 ## Raspi connector Pin Mapping
-<img src="https://raw.githubusercontent.com/wiki/cherrywalter/LarixEDU_Arduino/pictures/Larix_EDU_V3_Raspi_pin_out/Larix_EDU_V3_Raspi_pin_out.png" width="1500">
+<img src="https://raw.githubusercontent.com/wiki/cherrywalter/LarixEDU_Arduino/pictures/Larix_EDU_V3_Raspi_pin_out/Larix_EDU_V3_Raspi_pin_out.png" width="1000">
+[Download Larix EDU V3 Raspberry Pi pinout](https://raw.githubusercontent.com/wiki/cherrywalter/LarixEDU_Arduino/pictures/Larix_EDU_V3_Raspi_pin_out/Larix_EDU_V3_Raspi_pin_out.png)
