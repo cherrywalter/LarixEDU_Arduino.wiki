@@ -21,7 +21,7 @@ For this reason the needed periphery for a educational flightcontrollerboard is 
 |------------|-------------------|--------------------|----------------|
 | ICM-20948  | yes | no |U6 |
 | DPS310 | yes | [Infineon DPS310 Arduino Library](https://github.com/Infineon/DPS310-Pressure-Sensor) | U7 |
-| PWM outputs | no | no | P2.2-P2.5 |
+| PWM outputs | yes | [Arduino analogWrite()](https://www.arduino.cc/reference/en/language/functions/analog-io/analogwrite/)| P2.2-P2.5 |
 | 4 in 1 ESC (4 pin) | no | no | P11 (ESC 4in1) |
 | 4 in 1 ESC (6 pin) | no | no | P10 (ESC 4in1)|
 | microSD card connector | yes | [Arduino Standard SD Library](https://www.arduino.cc/en/Reference/SD) | X1 (MicroSD) |
