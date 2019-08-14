@@ -18,6 +18,7 @@ For this reason the needed periphery for a educational flightcontrollerboard is 
 
 ## Microcontroller Board
 For a more detailed library help/description please have a look at the library pages, listet on the sideboard.
+
 | Peripheral | Aviable in Arduino | Library Available | Part in Schematic |
 |------------|-------------------|--------------------|----------------|
 | ICM-20948  | yes | [External Library](https://github.com/dtornqvist/icm-20948-arduino-library) |U6 |
