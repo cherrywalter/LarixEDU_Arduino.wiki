@@ -1,5 +1,5 @@
 ## Pin out Table
-This Table gives an overview about the pin numbering in the Arduino IDE, the corresponding pins on the XMC and how the pin is connected on the Larix EDU V3.
+This table gives an overview about the pin numbering in the Arduino IDE, the corresponding pins on the XMC and how the pin is connected on the Larix EDU V3.
 
 |Pin in Arduino IDE | XMC pin name | function |
 |-------------------|--------------|----------|
