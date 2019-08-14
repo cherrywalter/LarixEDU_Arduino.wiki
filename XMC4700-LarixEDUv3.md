@@ -17,6 +17,7 @@ For this reason the needed periphery for a educational flightcontrollerboard is 
 * solder pads to set power for [Raspberry Pi](https://www.raspberrypi.org/) continuous or switched
 
 ## Microcontroller Board
+For a more detailed library help/description please have a look at the library pages, listet on the sideboard.
 | Peripheral | Aviable in Arduino | Library Available | Part in Schematic |
 |------------|-------------------|--------------------|----------------|
 | ICM-20948  | yes | [External Library](https://github.com/dtornqvist/icm-20948-arduino-library) |U6 |
