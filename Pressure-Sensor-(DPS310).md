@@ -34,6 +34,10 @@ The following examples are known to work "out of the box":
 
 The example for interrupt does currently not work. The following example is a working version which uses the interrupt function of the DPS310
 
+<details>
+  <summary>DPS310 interrupt example (click to show example code)</summary>
+  <p>
+
 ``` cpp
 #include <Dps310.h>
 
