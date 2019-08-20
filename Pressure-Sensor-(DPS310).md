@@ -187,4 +187,6 @@ void fifoFull()
   measurements_available = 1;
 }
 ```
+</details>  
+
 [Download .ino](https://raw.githubusercontent.com/cherrywalter/LarixEDU_Arduino/master/ExampleProjects/DPS310_interrupt/DPS310_interrupt.ino)
