@@ -35,7 +35,7 @@ The following examples are known to work "out of the box":
 The example for interrupt does currently not work. The following example is a working version which uses the interrupt function of the DPS310
 
 <details>
-  <summary>DPS310 interrupt example (click to expand code)</summary>
+  <summary>DPS310 interrupt example (click to expand code) </summary>
   <p>
 
 ``` cpp
@@ -187,3 +187,4 @@ void fifoFull()
   measurements_available = 1;
 }
 ```
+[Download .ino](https://github.com/cherrywalter/LarixEDU_Arduino/raw/master/LarixEDU_Arduino/ExampleProjects/DPS310_interrupt/DPS310_interrupt.ino)
