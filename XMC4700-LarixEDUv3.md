@@ -45,5 +45,5 @@ For a more detailed library help/description please have a look at the library p
 
 ## Tipps and Tricks
 * The jumper J2 is needed to supply the Raspberry Pi with power. Also the connector as it is just works when to of the jumper pins are connected. There are two ways to use the Jumper:
-  * connect pin 1 and 2 for continuous supply of the Raspberry Pi connector.
-  * connect pin 2 and 3 to switch on the supply Raspberry Pi connector with setting Pin 15 in the Arduino IDE on "HIGH".
+  * connect pin 1 and 2 for continuous supply of the Raspberry Pi connector
+  * connect pin 2 and 3 to switch on the supply Raspberry Pi connector with setting Pin 15 in the Arduino IDE on "HIGH"
