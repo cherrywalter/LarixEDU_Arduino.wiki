@@ -3,6 +3,7 @@ Here are general things about the library, the sensor/object it uses etc...
 
 ## Pin Numbering/Assignment
 This gives an overview about the used pins in the library
+
 | Arduino pin number/label | XMC 4700 pin | function |
 |------------|--------------|----------|
 |  |  |  |
