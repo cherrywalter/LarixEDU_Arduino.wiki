@@ -10,4 +10,4 @@
     * [IMU (ICM20948)](https://github.com/cherrywalter/LarixEDU_Arduino/wiki/ICM-20948)
     * [SD Card](https://github.com/cherrywalter/LarixEDU_Arduino/wiki/SD-Card)
   * Examples
-    * [Datalogger](https://github.com/cherrywalter/LarixEDU_Arduino/wiki/Example-Datalogger.md)
+    * [Datalogger](https://github.com/cherrywalter/LarixEDU_Arduino/wiki/Example-Datalogger)
