@@ -34,7 +34,7 @@ For a more detailed library help/description please have a look at the library p
 | 4 pin DAC/ADC | no | no | P12 (DAC/ADC) |
 | 4 pin RC connector | no | no | P7 (RC) |
 | 10 pin debug output | no | no | P3 (debug) |
-| solder pads for Raspberry Pi power |  |  | J2 |
+| solder pads for Raspberry Pi power | yes | not needed | J2 |
 
 <p float="middle">
   <img src="https://raw.githubusercontent.com/wiki/cherrywalter/LarixEDU_Arduino/pictures/EDU_V3_Pictures/EDUV3_TOP.jpg" width="350" />
