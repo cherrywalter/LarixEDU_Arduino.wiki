@@ -1,5 +1,7 @@
 ## General
-This is a simple Datalogger reads all the data from the sensors on the Larix EDU V3 and saves the data as .txt file on the sd card.
+This is a simple Datalogger reads all data from the sensors on the Larix EDU V3 and saves the data as .txt file on the sd card.
+
+[Download datalogger as .ino](https://raw.githubusercontent.com/cherrywalter/LarixEDU_Arduino/master/ExampleProjects/IMU_DPS_Datalogger/IMU_DPS_Datalog.ino)
 
 <details>
   <summary>click to show program code</summary>
