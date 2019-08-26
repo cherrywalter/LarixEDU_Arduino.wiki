@@ -305,7 +305,7 @@ clc
 IMU_Data = [];
 
 %open File and convert it so it is possible to use the data in matlab
-Datafile = fopen('F:\IMU.TXT');
+Datafile = fopen('Location of logging file goes here');
 MeasurementData = textscan(Datafile,'%s');
 MeasurementData = MeasurementData{1,1};
 DataSize = size(MeasurementData);
