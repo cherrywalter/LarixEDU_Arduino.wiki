@@ -289,6 +289,7 @@ void loop()
 
 There is also an option to read in the created files into matlab. This small example program makes some nice matlab plots out of the sensor data.
 
+[download as .m file](https://raw.githubusercontent.com/cherrywalter/LarixEDU_Arduino/master/ExampleProjects/IMU_DPS_Datalogger/DatalogRead.m)
 <details>
   <summary>click to show program code</summary>
   <p>
