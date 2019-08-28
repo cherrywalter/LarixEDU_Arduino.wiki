@@ -38,7 +38,7 @@ This table gives an overview about the pin numbering in the Arduino IDE, the cor
 | 32 | P1.6 | SD_DAT_1 |
 | 33 | P1.7 | SD_DAT_2 |
 | 34 | P1.10 | SD_CD |
-| 35 | P14.5 | DPS_INT |
+| 35 | P2.6 | DPS_INT |
 | 36 | P14.5 | Isense_ESC |
 | 37 | P14.6 | Vbat_ESC |
 | 38 | P14.7 | Vbat |
