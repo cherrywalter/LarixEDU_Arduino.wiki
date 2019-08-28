@@ -1,5 +1,9 @@
 # Known Issues
 
+## Arduino Implementation
+* ADC reading from Vbat and Vbat_ESC (arduino pins 38 and 37)
+
+
 ## Program Library
 * Arduino 1.8.0 IDE might have problems with the XMC-for-Arduino releases, please update to the newest one
 * The interrupt declaraition does currently work just with the DPS interrput pin
