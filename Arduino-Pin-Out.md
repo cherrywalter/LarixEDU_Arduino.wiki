@@ -39,11 +39,11 @@ This table gives an overview about the pin numbering in the Arduino IDE, the cor
 | 33 | P1.7 | SD_DAT_2 |
 | 34 | P1.10 | SD_CD |
 | 35 | P2.6 | DPS_INT |
-| 36 | P14.5 | Isense_ESC |
-| 37 | P14.6 | Vbat_ESC |
-| 38 | P14.7 | Vbat |
-| 39 | P14.8 | P14.8 |
-| 40 | P14.9 | P14.9 |
+| 36 or A0 | P14.5 | Isense_ESC |
+| 37 or A1 | P14.6 | Vbat_ESC |
+| 38 or A2 | P14.7 | Vbat |
+| 39 or A3 | P14.8 | P14.8 |
+| 40 or A4 | P14.9 | P14.9 |
 
 ## Raspi connector Pin Mapping
 <img src="https://raw.githubusercontent.com/wiki/cherrywalter/LarixEDU_Arduino/pictures/Larix_EDU_V3_Raspi_pin_out/Larix_EDU_V3_Raspi_pin_out.png" width="1000">
