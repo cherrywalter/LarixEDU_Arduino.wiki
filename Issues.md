@@ -1,7 +1,7 @@
 # Known Issues
 
 ## Arduino Implementation
-* ADC reading from Vbat and Vbat_ESC (arduino pins 38 and 37) does not work
+* ADC reading from Vbat and Vbat_ESC (arduino analog pins A2 and A1) does not work
 
 
 ## Program Library
